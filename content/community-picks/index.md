@@ -51,6 +51,12 @@ Best software picks for HAMs using a Mac:
 - [RUMLogNG - The best overall Mac OS logging software for everyday logging and contesting](https://www.dl2rum.de/rumsoft/RUMLog.html)
 - [iDigi - CW, RTTY, FT8, FT4, WSPR, PSK, ... decoding and sending](https://idigi.ch)
 
+## Windows and HAM
+
+Best Windows tools for HAMs still using Windows PCs:
+
+- [SerialLoom, free and open-source virtual serial port software.](https://www.serialloom.com/)
+
 ## Talks and presentations
 
 - [Curated list of talks by Jan Van Ryswyck](https://github.com/JanVanRyswyck/awesome-talks)
