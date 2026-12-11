@@ -22,5 +22,6 @@ ON4FF
   {{< card link="docs/vscode/adif" title="ADIF syntax highlighting" subtitle="Visual Studio Code extension" >}}
   {{< card link="docs/contesting/contest-recording" title="Contest audio recording" subtitle="Contesting" >}}
   {{< card link="docs/contesting/microphone-audio-settings" title="Microphone audio settings" subtitle="Contesting" >}}
+  {{< card link="docs/software/gpsntp" title="GPS NTP service (Windows)" subtitle="Software Development" >}}
   {{< card link="docs/ads-b/pi-adsb-docker" title="ADS-B feeder using Docker" subtitle="Raspberry Pi" >}}
 {{< /cards >}}
